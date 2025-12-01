@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">MyDashboard</div>
+        <ul>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#table">Data Table</a></li>
+            <li><a href="#analytics">Analytics</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- DASHBOARD CARDS -->
+    <section id="dashboard">
+        <h2>Dashboard Overview</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Total Users</h3>
+                <p id="totalUsers">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Revenue</h3>
+                <p id="totalRevenue">$0</p>
+            </div>
+
+            <div class="card">
+                <h3>Average Rating</h3>
+                <p id="avgRating">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Active Users</h3>
+                <p id="activeUsers">0</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TABLE SECTION -->
+    <section id="table">
+        <h2>Users Data Table</h2>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search user...">
+        </div>
+
+        <div class="table-container">
+            <table id="userTable">
+                <thead>
+                    <tr>
+                        <th onclick="sortTable('id')">ID</th>
+                        <th onclick="sortTable('name')">Name</th>
+                        <th onclick="sortTable('email')">Email</th>
+                        <th onclick="sortTable('country')">Country</th>
+                        <th onclick="sortTable('revenue')">Revenue</th>
+                        <th onclick="sortTable('rating')">Rating</th>
+                        <th onclick="sortTable('status')">Status</th>
+                    </tr>
+                </thead>
+                <tbody id="tableBody"></tbody>
+            </table>
+
+            <div class="pagination">
+                <button id="prevBtn">Prev</button>
+                <span id="pageInfo"></span>
+                <button id="nextBtn">Next</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CHARTS -->
+    <section id="analytics">
+        <h2>Analytics & Charts</h2>
+
+        <div class="chart-section">
+            <canvas id="barChart"></canvas>
+        </div>
+
+        <div class="chart-section">
+            <canvas id="lineChart"></canvas>
+        </div>
+
+        <div class="chart-section">
+            <canvas id="pieChart"></canvas>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+     <section class="about">
+   <h1>About This Dashboard</h1>
+   <p>
+       This frontend-only dashboard demonstrates real-time search, sorting, pagination,
+       interactive charts and responsive UI using HTML, CSS, and JavaScript.
+   </p>
+   <h2>Features</h2>
+   <ul>
+       <li>✔ Live Data Table (Search + Sort + Pagination)</li>
+       <li>✔ Summary Dashboard Cards</li>
+       <li>✔ Interactive Charts (Bar, Line, Pie)</li>
+       <li>✔ Clean Responsive UI</li>
+       <li>✔ 100% Frontend — No backend required</li>
+   </ul>
+   <h2>Developer</h2>
+   <p><strong>Nikhil kashyap </strong></p>
+    <p>Created as a personal project to showcase frontend development skills.</p>
+</section>
+
+    <script src="script.js"></script>
+</body>
+</html>
